@@ -1,0 +1,26 @@
+# Projeto: Site Pessoal - Matheus Henrique
+
+Como abrir o site localmente
+
+1. Baixe o arquivo ZIP do projeto.
+2. Extraia o conteúdo para uma pasta no seu computador.
+3. Abra o arquivo `index.html` com qualquer navegador (Chrome, Edge, Firefox etc.).
+4. Navegue entre as páginas usando o menu no topo:
+   - Início: informações pessoais e projetos.
+   - Sobre: linha do tempo de experiências profissionais.
+   - Contato: formulário para envio de mensagens.
+
+Estrutura do projeto
+
+- "index.html" -> Página inicial com informações pessoais e projetos.
+- "extra.html" -> Página extra com linha do tempo de experiências profissionais.
+- "contato.html" -> Página de contato com formulário.
+- "linhadotempo.html" -> Pagina contendo linha do tempo profissional.
+- "style.css" -> Estilos CSS compartilhados para todas as páginas.
+- "images/" -> Pasta contendo todas as imagens utilizadas no site (fotos, ícones, etc.).
+
+Link do vídeo de apresentação
+
+https://drive.google.com/drive/folders/1fDLLossT0NAfCXFUxFA_fKsLHEgppUbQ?usp=sharing
+
+

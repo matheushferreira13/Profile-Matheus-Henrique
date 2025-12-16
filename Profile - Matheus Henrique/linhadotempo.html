@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiências</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Linha do tempo estilizada */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+            padding-left: 50px;
+        }
+
+        /* Linha vertical */
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #6d6d6d;
+            border-radius: 2px;
+        }
+
+        /* Cada evento */
+        .timeline-event {
+            position: relative;
+            margin-bottom: 50px;
+            padding: 10px 20px;
+            background: rgba(42, 42, 42, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        /* Bolinha no evento */
+        .timeline-event::before {
+            content: '';
+            position: absolute;
+            left: -37px;
+            top: 15px;
+            width: 20px;
+            height: 20px;
+            background: #6d6d6d;
+            border: 3px solid #e0e0e0;
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Ano */
+        .timeline-event h3 {
+            margin: 0;
+            font-size: 20px;
+            color: #e0e0e0;
+        }
+
+        /* Descrição */
+        .timeline-event p {
+            margin: 5px 0 0 0;
+            color: #cfcfcf;
+        }
+
+        /* Hover do evento */
+        .timeline-event:hover {
+            transform: translateY(-5px);
+            background: #6d6d6d;
+            color: #121212;
+        }
+
+        .timeline-event:hover p {
+            color: #121212;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Minha Linha do Tempo Profissional</h2>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+            <a href="linhadotempo.html" class="ativo">Linha do Tempo</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="timeline">
+            <div class="timeline-event">
+                <h3>2018</h3>
+                <p>Jovem Aprendiz de Controle de Qualidade</p>
+            </div>
+            <div class="timeline-event">
+                <h3>2022</h3>
+                <p>Trabalhando no Banco</p>
+            </div>
+            <div class="timeline-event">
+                <h3>2024</h3>
+                <p>Trabalhando como Analista de Gestão</p>
+            </div>
+            <div class="timeline-event">
+                <h3>2025</h3>
+                <p>Início dos estudos como Desenvolvedor</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Matheus Henrique
+    </footer>
+</body>
+</html>
